@@ -1,0 +1,65 @@
+body{
+    background-color: #c2b9ad;
+}
+
+.my-profile{
+    text-align: center;
+    font-size: 20px;
+}
+.my-img{
+    width: 300px;
+    height: 350px;
+    border-radius: 30%;
+    border: 5px solid #705b49;
+    margin-top: 20px;
+}
+.bout-me{
+    text-align: center;
+    margin-top: 45px;
+    margin-left: 200px;
+    margin-right: 200px;
+    font-size: 18px;
+    font-family:sans-serif;
+    border: #705b49;
+    border-style: solid;
+    border-width: 3px;
+    border-bottom-left-radius: 10%;
+    border-bottom-right-radius: 10%;
+    border-top-left-radius: 10%;
+    border-top-right-radius: 10%;
+}
+h1{
+    font-family: "Lucida Calligraphy";
+    font-size: 55px;
+    color: #6e473b;
+}
+a{
+    text-decoration: none;
+    color:#283ca4;
+}
+.contact-info{
+    margin-left: 50px;
+    padding-top: 60px; 
+}
+.logo{
+    width:200px;
+    height:200px;
+    border-radius: 50%;
+}
+.emslogo{
+    text-align: right;
+    margin-top: 50px;
+    margin-right: 80px;
+}
+footer{
+    text-align: right;
+    margin-right: 70px;
+    padding-top: 50px;
+
+}
+
+
+    
+    
+
+
